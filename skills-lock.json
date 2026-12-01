@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "skills": {
+    "oil-motion-effect": {
+      "source": "oil-oil/oil-ui",
+      "sourceType": "github",
+      "skillPath": "skills/oil-motion-effect/SKILL.md",
+      "computedHash": "6e819a605fa395f94eb3efeba927bd1305b1dab2edb9fe13936abd019e2597c4"
+    },
+    "ui-design": {
+      "source": "uxpilot-ai/frontend-design-skill",
+      "sourceType": "github",
+      "skillPath": "skills/ui-design/SKILL.md",
+      "computedHash": "49252992ec17e80d71dcca2af32e9cc511565814ede5b42cd197d04aa2d102a6"
+    }
+  }
+}

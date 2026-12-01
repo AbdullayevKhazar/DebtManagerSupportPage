@@ -1,82 +1,628 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="az">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="light dark">
-  <meta name="description" content="Borc İdarəsi tətbiqinin məxfilik siyasəti və dəstəyi. Privacy policy and support for the Borc İdarəsi app.">
-  <title>Borc İdarəsi</title>
-  <link rel="stylesheet" href="styles.css">
-</head>
-<body id="az">
-  <div id="en" class="language-target" aria-hidden="true"></div>
-  <div class="site">
-    <header class="masthead">
-      <div class="shell masthead-inner" data-locale="az" lang="az">
-        <a class="brand" href="index.html" aria-current="page">Borc İdarəsi</a>
-        <nav class="page-nav" aria-label="Əsas naviqasiya">
-          <a href="privacy.html">Məxfilik</a>
-          <a href="support.html">Dəstək</a>
-        </nav>
-        <nav class="language-nav" aria-label="Dil">
-          <a href="#az" lang="az" aria-current="true">Azərbaycan</a>
-          <a href="#en" lang="en">English</a>
-        </nav>
-      </div>
-      <div class="shell masthead-inner" data-locale="en" lang="en">
-        <a class="brand" href="index.html#en" aria-current="page">Borc İdarəsi</a>
-        <nav class="page-nav" aria-label="Main navigation">
-          <a href="privacy.html#en">Privacy</a>
-          <a href="support.html#en">Support</a>
-        </nav>
-        <nav class="language-nav" aria-label="Language">
-          <a href="#az" lang="az">Azərbaycan</a>
-          <a href="#en" lang="en" aria-current="true">English</a>
-        </nav>
-      </div>
-    </header>
-    <main class="shell main-content">
-      <div data-locale="az" lang="az">
-        <section class="intro">
-          <h1>Borc İdarəsi</h1>
-          <p class="lead">Tətbiqin məlumatlarınızdan necə istifadə etdiyini öyrənin və istifadə ilə bağlı kömək alın.</p>
-        </section>
-        <div class="directory">
-          <a href="privacy.html">
-            <strong>Məxfilik siyasəti</strong>
-            <span>Cihazdakı qeydlər, icazələr və Google Drive yedəkləri.</span>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <meta
+      name="description"
+      content="Borc İdarəsi — borcluları, ödənişləri və hesabatları cihazınızda idarə etmək üçün mobil jurnal."
+    />
+    <title>Borc İdarəsi — borclarınızı aydın idarə edin</title>
+    <link rel="icon" href="assets/adaptive-icon.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body id="az" class="home">
+    <a class="skip-link" href="#main">Məzmuna keç / Skip to content</a>
+    <div id="en" class="language-target" aria-hidden="true"></div>
+    <div class="site">
+      <header class="masthead home-nav">
+        <div class="shell masthead-inner" data-locale="az" lang="az">
+          <a class="brand" href="index.html" aria-label="Borc İdarəsi" aria-current="page">
+            <img class="brand-logo" src="assets/adaptive-icon.png" alt="" />
           </a>
-          <a href="support.html">
-            <strong>Dəstək</strong>
-            <span>Tez-tez verilən suallar və əlaqə məlumatı.</span>
-          </a>
+          <nav class="page-nav" aria-label="Əsas naviqasiya">
+            <a href="#imkanlar">İmkanlar</a>
+            <a href="#yedekleme">Yedəkləmə</a>
+            <a href="support.html">Dəstək</a>
+            <a href="privacy.html">Məxfilik</a>
+          </nav>
+          <div class="nav-tools">
+            <nav class="language-nav" aria-label="Dil">
+              <a href="#az" lang="az" aria-current="true">AZ</a>
+              <a href="#en" lang="en">EN</a>
+            </nav>
+          </div>
         </div>
-      </div>
-      <div data-locale="en" lang="en">
-        <section class="intro">
-          <h1>Borc İdarəsi</h1>
-          <p class="lead">Learn how the app handles your data and get help using it.</p>
-        </section>
-        <div class="directory">
-          <a href="privacy.html#en">
-            <strong>Privacy policy</strong>
-            <span>On-device records, permissions, and Google Drive backups.</span>
+        <div class="shell masthead-inner" data-locale="en" lang="en">
+          <a class="brand" href="index.html#en" aria-label="Borc İdarəsi" aria-current="page">
+            <img class="brand-logo" src="assets/adaptive-icon.png" alt="" />
           </a>
-          <a href="support.html#en">
-            <strong>Support</strong>
-            <span>Frequently asked questions and contact information.</span>
-          </a>
+          <nav class="page-nav" aria-label="Main navigation">
+            <a href="#features-en">Features</a>
+            <a href="#backup-en">Backup</a>
+            <a href="support.html#en">Support</a>
+            <a href="privacy.html#en">Privacy</a>
+          </nav>
+          <div class="nav-tools">
+            <nav class="language-nav" aria-label="Language">
+              <a href="#az" lang="az">AZ</a>
+              <a href="#en" lang="en" aria-current="true">EN</a>
+            </nav>
+          </div>
         </div>
-      </div>
-    </main>
-    <footer class="shell site-footer">
-      <div data-locale="az" lang="az">
-        <a href="support.html">Əlaqə və dəstək</a>
-      </div>
-      <div data-locale="en" lang="en">
-        <a href="support.html#en">Contact and support</a>
-      </div>
-    </footer>
-  </div>
-</body>
+      </header>
+
+      <main id="main">
+        <div data-locale="az" lang="az">
+          <section class="home-hero">
+            <div class="shell hero-message">
+              <p class="product-name">Borc İdarəsi</p>
+              <h1>Borcları yaddaşda deyil,<br />aydın jurnalda saxlayın.</h1>
+              <p>
+                Borcluları, ödənişləri və qeydləri bir yerdə idarə edin. Hesab
+                açmadan, gündəlik işinizə uyğun sadə və etibarlı mobil jurnal.
+              </p>
+              <div class="hero-actions">
+                <a class="button primary" href="support.html#getting-started"
+                  >İşə başlayın</a
+                ><a class="button secondary" href="#imkanlar"
+                  >İmkanlara baxın <span aria-hidden="true">↓</span></a
+                >
+              </div>
+            </div>
+            <div
+              class="home-visual-plane"
+              aria-label="Borc İdarəsi tətbiqinin üç telefon üzərində önizləməsi"
+            >
+              <div class="phone-stage shell" aria-hidden="true">
+                <div class="phone phone-left">
+                  <div class="phone-shell">
+                    <div class="phone-speaker"></div>
+                    <div class="app-screen compact-screen">
+                      <div class="app-top"><span>Jurnal</span><b>•••</b></div>
+                      <p class="screen-label">Son qeydlər</p>
+                      <div class="mini-entry">
+                        <i class="avatar">A</i
+                        ><span><b>Alıcı A</b><small>Bu gün</small></span
+                        ><strong>+₼</strong>
+                      </div>
+                      <div class="mini-entry">
+                        <i class="avatar">T</i
+                        ><span><b>Təchizatçı</b><small>Dünən</small></span
+                        ><strong>−₼</strong>
+                      </div>
+                      <div class="mini-entry">
+                        <i class="avatar">M</i
+                        ><span><b>Müştəri</b><small>12 noyabr</small></span
+                        ><strong>+₼</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone phone-main">
+                  <div class="phone-shell">
+                    <div class="phone-island"></div>
+                    <div class="app-screen main-screen">
+                      <div class="app-top">
+                        <span>Borc İdarəsi</span><b>＋</b>
+                      </div>
+                      <p class="screen-kicker">Ümumi balans</p>
+                      <div class="screen-balance">₼ •••••</div>
+                      <div class="screen-tabs">
+                        <span class="active">Hamısı</span><span>Borclar</span
+                        ><span>Ödənişlər</span>
+                      </div>
+                      <div class="main-list">
+                        <div>
+                          <i class="avatar green">A</i
+                          ><span
+                            ><b>Alıcı A</b
+                            ><small>Son əməliyyat: bu gün</small></span
+                          ><strong>₼ •••</strong>
+                        </div>
+                        <div>
+                          <i class="avatar sand">T</i
+                          ><span
+                            ><b>Təchizatçı</b
+                            ><small>Son əməliyyat: dünən</small></span
+                          ><strong>₼ •••</strong>
+                        </div>
+                        <div>
+                          <i class="avatar blue">M</i
+                          ><span
+                            ><b>Müştəri</b
+                            ><small>Son əməliyyat: 12 noyabr</small></span
+                          ><strong>₼ •••</strong>
+                        </div>
+                      </div>
+                      <div class="app-dock">
+                        <span>◉<small>Jurnal</small></span
+                        ><span>⇧<small>Hesabat</small></span
+                        ><span>⚙<small>Ayarlar</small></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone phone-right">
+                  <div class="phone-shell">
+                    <div class="phone-speaker"></div>
+                    <div class="app-screen compact-screen report-screen">
+                      <div class="app-top"><span>Hesabat</span><b>↗</b></div>
+                      <p class="screen-label">PDF çıxarışı</p>
+                      <div class="report-mark">PDF</div>
+                      <div class="report-line"></div>
+                      <div class="report-line short"></div>
+                      <button tabindex="-1">Paylaş</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="trust-row" aria-label="Əsas üstünlüklər">
+            <div class="shell">
+              <div>
+                <strong>Hesabsız istifadə</strong
+                ><span>Əsas jurnal cihazda işləyir</span>
+              </div>
+              <div>
+                <strong>PDF hesabatlar</strong><span>Çıxarışları paylaşın</span>
+              </div>
+              <div>
+                <strong>Google Drive</strong
+                ><span>Seçdiyiniz zaman yedəkləyin</span>
+              </div>
+              <div>
+                <strong>Face ID</strong
+                ><span>Biometrik girişi aktivləşdirin</span>
+              </div>
+            </div>
+          </section>
+
+          <section class="home-section benefits" id="imkanlar">
+            <div class="shell">
+              <div class="section-intro">
+                <p class="section-label">Gündəlik idarəetmə</p>
+                <h2>Hər borcun aydın tarixçəsi.</h2>
+                <p>
+                  Kimə, nə qədər və nə vaxt — vacib məlumatı qarışıq
+                  cədvəllərsiz izləyin.
+                </p>
+              </div>
+              <div class="benefit-rows">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Borclular bir yerdə</h3>
+                    <p>
+                      Ad, telefon nömrəsi, ünvan və qeydləri hər borclunun öz
+                      tarixçəsində saxlayın.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Ödənişlər aydın görünür</h3>
+                    <p>
+                      Borc və ödəniş əməliyyatlarını tarix və qeydlərlə jurnala
+                      əlavə edin.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Hesabat paylaşmağa hazırdır</h3>
+                    <p>
+                      Borclunun səhifəsindən PDF çıxarışı yaradın və sistem
+                      paylaşım panelindən göndərin.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="story-section backup-story" id="yedekleme">
+            <div class="shell story-grid">
+              <div class="story-copy">
+                <p class="section-label">Yedəkləmə və bərpa</p>
+                <h2>Jurnalınız yeni cihazda da sizinlədir.</h2>
+                <p>
+                  Seçdiyiniz zaman məlumatların dəstəklənən yedəyini şəxsi
+                  Google Drive hesabınızda yaradın. Eyni hesabla daxil olub
+                  yedəyi bərpa edin.
+                </p>
+                <a class="text-link" href="support.html#backup"
+                  >Addım-addım təlimat <span aria-hidden="true">→</span></a
+                ><small
+                  >Yedək JSON faylı tətbiq tərəfindən ayrıca şifrələnmir.
+                  Ətraflı məlumat üçün məxfilik siyasətinə baxın.</small
+                >
+              </div>
+              <div class="backup-visual" aria-hidden="true">
+                <div class="drive-orbit"><span>G</span></div>
+                <div class="backup-phone">
+                  <div class="backup-check">✓</div>
+                  <strong>Yedəkləmə tamamlandı</strong><span>Google Drive</span>
+                  <div class="backup-progress"><i></i></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="story-section migration-story">
+            <div class="shell story-grid reverse">
+              <div class="migration-visual" aria-hidden="true">
+                <div class="device android">
+                  <span>Android</span>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+                <div class="transfer-line"><i></i><b>→</b></div>
+                <div class="device iphone">
+                  <span>iPhone</span>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+              </div>
+              <div class="story-copy">
+                <p class="section-label">Android-dən iPhone-a</p>
+                <h2>Cihaz dəyişir. Jurnal davam edir.</h2>
+                <p>
+                  Köhnə cihazda yeni Google Drive yedəyi yaradın, iPhone-da eyni
+                  hesaba daxil olun və nəzərdə tutduğunuz faylı bərpa edin.
+                </p>
+                <a class="text-link" href="support.html#migration"
+                  >Keçid bələdçisini açın <span aria-hidden="true">→</span></a
+                >
+              </div>
+            </div>
+          </section>
+
+          <section class="home-section faq-preview">
+            <div class="shell faq-layout">
+              <div class="section-intro">
+                <p class="section-label">Dəstək</p>
+                <h2>Tez cavablar.</h2>
+                <p>Ən çox verilən sualların qısa cavabları.</p>
+                <a class="text-link" href="support.html#faq"
+                  >Bütün suallara baxın <span aria-hidden="true">→</span></a
+                >
+              </div>
+              <div class="home-faq">
+                <details>
+                  <summary>
+                    <span>Google Drive yedəyi niyə görünmür?</span><i>+</i>
+                  </summary>
+                  <p>
+                    İnternet bağlantısını və yedəyi yaratdığınız Google hesabına
+                    daxil olduğunuzu yoxlayın.
+                  </p>
+                </details>
+                <details>
+                  <summary>
+                    <span>Face ID ilə daxil ola bilmirəm. Nə edim?</span
+                    ><i>+</i>
+                  </summary>
+                  <p>
+                    Cihazın biometrik qeydiyyatını və tətbiqin Face ID icazəsini
+                    yoxlayın, sonra “Təkrar yoxla” düyməsinə toxunun.
+                  </p>
+                </details>
+                <details>
+                  <summary>
+                    <span
+                      >Kontakt icazəsi olmadan borclu əlavə edə bilərəm?</span
+                    ><i>+</i>
+                  </summary>
+                  <p>
+                    Bəli. Adı və telefon nömrəsini formaya əl ilə daxil edə
+                    bilərsiniz.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div data-locale="en" lang="en">
+          <section class="home-hero">
+            <div class="shell hero-message">
+              <p class="product-name">Borc İdarəsi</p>
+              <h1>Keep debts out of memory<br />and in a clear ledger.</h1>
+              <p>
+                Manage debtors, payments, and notes together. A focused mobile
+                ledger that works without requiring an account.
+              </p>
+              <div class="hero-actions">
+                <a class="button primary" href="support.html#getting-started-en"
+                  >Get started</a
+                ><a class="button secondary" href="#features-en"
+                  >Explore features <span aria-hidden="true">↓</span></a
+                >
+              </div>
+            </div>
+            <div class="home-visual-plane">
+              <div class="phone-stage shell" aria-hidden="true">
+                <div class="phone phone-left">
+                  <div class="phone-shell">
+                    <div class="phone-speaker"></div>
+                    <div class="app-screen compact-screen">
+                      <div class="app-top"><span>Ledger</span><b>•••</b></div>
+                      <p class="screen-label">Recent records</p>
+                      <div class="mini-entry">
+                        <i class="avatar">A</i
+                        ><span><b>Customer A</b><small>Today</small></span
+                        ><strong>+₼</strong>
+                      </div>
+                      <div class="mini-entry">
+                        <i class="avatar">S</i
+                        ><span><b>Supplier</b><small>Yesterday</small></span
+                        ><strong>−₼</strong>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone phone-main">
+                  <div class="phone-shell">
+                    <div class="phone-island"></div>
+                    <div class="app-screen main-screen">
+                      <div class="app-top">
+                        <span>Borc İdarəsi</span><b>＋</b>
+                      </div>
+                      <p class="screen-kicker">Total balance</p>
+                      <div class="screen-balance">₼ •••••</div>
+                      <div class="screen-tabs">
+                        <span class="active">All</span><span>Debts</span
+                        ><span>Payments</span>
+                      </div>
+                      <div class="main-list">
+                        <div>
+                          <i class="avatar green">A</i
+                          ><span
+                            ><b>Customer A</b
+                            ><small>Last entry: today</small></span
+                          ><strong>₼ •••</strong>
+                        </div>
+                        <div>
+                          <i class="avatar sand">S</i
+                          ><span
+                            ><b>Supplier</b
+                            ><small>Last entry: yesterday</small></span
+                          ><strong>₼ •••</strong>
+                        </div>
+                      </div>
+                      <div class="app-dock">
+                        <span>◉<small>Ledger</small></span
+                        ><span>⇧<small>Reports</small></span
+                        ><span>⚙<small>Settings</small></span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone phone-right">
+                  <div class="phone-shell">
+                    <div class="phone-speaker"></div>
+                    <div class="app-screen compact-screen report-screen">
+                      <div class="app-top"><span>Report</span><b>↗</b></div>
+                      <p class="screen-label">PDF statement</p>
+                      <div class="report-mark">PDF</div>
+                      <div class="report-line"></div>
+                      <div class="report-line short"></div>
+                      <button tabindex="-1">Share</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="trust-row">
+            <div class="shell">
+              <div>
+                <strong>No account required</strong
+                ><span>The main ledger stays on device</span>
+              </div>
+              <div>
+                <strong>PDF reports</strong
+                ><span>Create and share statements</span>
+              </div>
+              <div>
+                <strong>Google Drive</strong
+                ><span>Back up when you choose</span>
+              </div>
+              <div>
+                <strong>Face ID</strong><span>Enable biometric access</span>
+              </div>
+            </div>
+          </section>
+          <section class="home-section benefits" id="features-en">
+            <div class="shell">
+              <div class="section-intro">
+                <p class="section-label">Daily management</p>
+                <h2>A clear history for every debt.</h2>
+                <p>
+                  Track who, how much, and when without a complicated
+                  spreadsheet.
+                </p>
+              </div>
+              <div class="benefit-rows">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Debtors in one place</h3>
+                    <p>
+                      Keep names, phone numbers, addresses, and notes in each
+                      debtor’s history.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Payments stay visible</h3>
+                    <p>
+                      Add debts and payments to the ledger with dates and notes.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Reports ready to share</h3>
+                    <p>
+                      Create a PDF statement from the debtor page and send it
+                      through the system share sheet.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+          <section class="story-section backup-story" id="backup-en">
+            <div class="shell story-grid">
+              <div class="story-copy">
+                <p class="section-label">Backup and restore</p>
+                <h2>Your ledger moves with you.</h2>
+                <p>
+                  When you choose, create a supported backup in your personal
+                  Google Drive. Sign in with the same account and restore it on
+                  another device.
+                </p>
+                <a class="text-link" href="support.html#backup-en"
+                  >Step-by-step guide <span>→</span></a
+                ><small
+                  >The JSON backup is not separately encrypted by the app. See
+                  the privacy policy for details.</small
+                >
+              </div>
+              <div class="backup-visual" aria-hidden="true">
+                <div class="drive-orbit"><span>G</span></div>
+                <div class="backup-phone">
+                  <div class="backup-check">✓</div>
+                  <strong>Backup complete</strong><span>Google Drive</span>
+                  <div class="backup-progress"><i></i></div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="story-section migration-story">
+            <div class="shell story-grid reverse">
+              <div class="migration-visual" aria-hidden="true">
+                <div class="device android">
+                  <span>Android</span>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+                <div class="transfer-line"><i></i><b>→</b></div>
+                <div class="device iphone">
+                  <span>iPhone</span>
+                  <div></div>
+                  <div></div>
+                  <div></div>
+                </div>
+              </div>
+              <div class="story-copy">
+                <p class="section-label">Android to iPhone</p>
+                <h2>Change devices. Continue the ledger.</h2>
+                <p>
+                  Create a fresh Google Drive backup on the old device, use the
+                  same account on iPhone, and restore the intended file.
+                </p>
+                <a class="text-link" href="support.html#migration-en"
+                  >Open the migration guide <span>→</span></a
+                >
+              </div>
+            </div>
+          </section>
+          <section class="home-section faq-preview">
+            <div class="shell faq-layout">
+              <div class="section-intro">
+                <p class="section-label">Support</p>
+                <h2>Quick answers.</h2>
+                <p>Short answers to common questions.</p>
+                <a class="text-link" href="support.html#faq-en"
+                  >View all questions <span>→</span></a
+                >
+              </div>
+              <div class="home-faq">
+                <details>
+                  <summary>
+                    <span>Why can’t I see a Google Drive backup?</span><i>+</i>
+                  </summary>
+                  <p>
+                    Check your connection and confirm you are signed in with the
+                    Google Account used for the backup.
+                  </p>
+                </details>
+                <details>
+                  <summary>
+                    <span>What if Face ID does not unlock the app?</span
+                    ><i>+</i>
+                  </summary>
+                  <p>
+                    Check biometric enrollment and the app’s Face ID permission,
+                    then tap “Try again.”
+                  </p>
+                </details>
+                <details>
+                  <summary>
+                    <span>Can I add someone without Contacts access?</span
+                    ><i>+</i>
+                  </summary>
+                  <p>Yes. Enter the name and phone number manually.</p>
+                </details>
+              </div>
+            </div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="site-footer home-footer">
+        <div class="shell footer-grid" data-locale="az">
+          <div>
+            <a class="brand footer-brand" href="index.html"
+              ><img
+                class="brand-logo"
+                src="assets/adaptive-icon.png"
+                alt=""
+              /><span>Borc İdarəsi</span></a
+            >
+            <p>Borc və ödəniş qeydləri üçün aydın mobil jurnal.</p>
+          </div>
+          <nav aria-label="Alt naviqasiya">
+            <a href="support.html">Dəstək mərkəzi</a
+            ><a href="privacy.html">Məxfilik siyasəti</a
+            ><a href="mailto:khazarabdullayev.dev@gmai.com">Əlaqə</a>
+          </nav>
+          <p class="footer-note">© <span data-year></span> Borc İdarəsi</p>
+        </div>
+        <div class="shell footer-grid" data-locale="en">
+          <div>
+            <a class="brand footer-brand" href="index.html#en"
+              ><img
+                class="brand-logo"
+                src="assets/adaptive-icon.png"
+                alt=""
+              /><span>Borc İdarəsi</span></a
+            >
+            <p>A clear mobile ledger for debt and payment records.</p>
+          </div>
+          <nav aria-label="Footer navigation">
+            <a href="support.html#en">Support center</a
+            ><a href="privacy.html#en">Privacy policy</a
+            ><a href="mailto:khazarabdullayev.dev@gmai.com">Contact</a>
+          </nav>
+          <p class="footer-note">© <span data-year></span> Borc İdarəsi</p>
+        </div>
+      </footer>
+    </div>
+  </body>
 </html>
